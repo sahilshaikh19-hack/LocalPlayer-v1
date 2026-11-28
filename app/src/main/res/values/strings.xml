@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Local Player</string>
+    <string name="no_track">No Track Selected</string>
+    <string name="select_song_hint">Swipe up or tap LIBRARY to browse folders</string>
+    <string name="library_btn">LIBRARY</string>
+    <string name="search_btn">SEARCH</string>
+    <string name="search_hint">Search songs, artists, albums, folders...</string>
+    <string name="folders_tab">FOLDERS</string>
+    <string name="all_songs_tab">SONGS</string>
+    <string name="playlists_tab">M3U</string>
+    <string name="rescan_btn">SCAN</string>
+    <string name="back_btn">PLAYER</string>
+    <string name="up_folder_btn">UP</string>
+    <string name="export_m3u_btn">SAVE M3U</string>
+    <string name="scanning_status">Scanning storage...</string>
+    <string name="wave_mode_scroll">SCROLL WAVE</string>
+    <string name="wave_mode_static">STATIC WAVE</string>
+    <string name="format_badge_placeholder">-- • -- kHz • -- kbps</string>
+    <string name="shuffle_off">SHUFFLE OFF</string>
+    <string name="shuffle_on">SHUFFLE ON</string>
+    <string name="repeat_off">REP OFF</string>
+    <string name="repeat_list">REP LIST</string>
+    <string name="repeat_song">REP 1</string>
+    <string name="lyrics_btn">LYRICS</string>
+    <string name="sleep_btn">SLEEP</string>
+    <string name="no_lyrics_found">No sidecar .lrc or embedded lyrics found for this track.</string>
+</resources>
